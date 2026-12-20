@@ -12,13 +12,13 @@ export default function Hero() {
   return <section className={styles.hero} aria-labelledby="hero-title">
     <div className={styles.spread}>
       <div className={styles.heading}>
-        <p className="kicker">Graduation invitation</p>
-        <h1 id="hero-title" tabIndex={-1}>Meet me on <em>graduation day.</em></h1>
+        <p className="kicker">Thiệp mời tốt nghiệp</p>
+        <h1 id="hero-title" tabIndex={-1}>Hẹn bạn vào<br/><em>ngày tốt nghiệp.</em></h1>
       </div>
       <div className={styles.studio}>
         <figure className={styles.print}>
           <PhotoSlot photo={portrait} priority />
-          <figcaption>Class of <em>{schedule.year}</em></figcaption>
+          <figcaption>Niên khóa <em>{schedule.year}</em></figcaption>
         </figure>
         <div className={styles.petals} aria-hidden="true">
           {petals.map(([left, duration, delay]) => <span key={left} style={{
@@ -27,9 +27,9 @@ export default function Hero() {
         </div>
       </div>
       <div className={styles.invite}>
-        <p>Come find me after the ceremony. I’d love a photo of the two of us before I hand back the gown.</p>
+        <p>Thùy mời bạn đến dự lễ tốt nghiệp và chụp cùng nhau một tấm ảnh kỷ niệm.</p>
         <div className={styles.dateline}><time dateTime={ceremony.startsAt}>{schedule.date.replaceAll('/', ' · ')} &nbsp; / &nbsp; {schedule.time}</time><br/>{ceremony.school}</div>
-        <a className="action" href="#ceremony">Ceremony details <span aria-hidden="true">↓</span></a>
+        <a className="action" href="#ceremony">Thông tin buổi lễ <span aria-hidden="true">↓</span></a>
       </div>
     </div>
   </section>

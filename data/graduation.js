@@ -5,12 +5,12 @@ export const graduate = {
 
 export const ceremony = {
   startsAt: '2026-12-26T15:30:00+07:00',
-  school: 'Nguyễn Tất Thành University',
-  address: '331 National Highway 1A, An Phú Đông Ward, Ho Chi Minh City',
+  school: 'Trường Đại học Nguyễn Tất Thành',
+  address: '331 QL1A, phường An Phú Đông, TP. Hồ Chí Minh',
 }
 
 const date = new Date(ceremony.startsAt)
-const format = (options) => new Intl.DateTimeFormat('en-GB', {
+const format = (options) => new Intl.DateTimeFormat('vi-VN', {
   timeZone: 'Asia/Ho_Chi_Minh', ...options,
 }).format(date)
 

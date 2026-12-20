@@ -1,9 +1,9 @@
-export const portrait = { id: 'hero', caption: 'Graduation portrait', src: null }
+export const portrait = { id: 'hero', caption: 'Ảnh chân dung lễ tốt nghiệp', src: '/photos/portrait.jpg' }
 
 export const photos = [
-  { id: 'memory-1', caption: 'First day on campus', src: null },
-  { id: 'memory-2', caption: 'Study group', src: null },
-  { id: 'memory-3', caption: 'After-class dinner', src: null },
-  { id: 'memory-4', caption: 'Class photo', src: null },
-  { id: 'memory-5', caption: 'Graduation day with friends', src: null },
+  { id: 'graduation-group', caption: 'Nhóm bạn ngày tốt nghiệp', src: '/photos/nhom-tot-nghiep.jpg' },
+  { id: 'friends-gathering', caption: 'Một buổi tụ họp cùng bạn bè', src: '/photos/buoi-tu-hop-ban-be.jpg' },
+  { id: 'classmates', caption: 'Bạn bè trong lớp', src: '/photos/ban-be-trong-lop.jpg' },
+  { id: 'beach-trip', caption: 'Chuyến đi biển cùng cả nhóm', src: '/photos/chuyen-di-bien.jpg' },
+  { id: 'friends-selfie', caption: 'Một tấm selfie cùng hội bạn', src: '/photos/anh-selfie-ban-be.jpg' },
 ]

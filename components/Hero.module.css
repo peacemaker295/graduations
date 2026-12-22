@@ -46,7 +46,7 @@
   background: repeating-linear-gradient(45deg, #ebd2b987 0 3px, #e2c3a684 3px 5px);
 }
 .print img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 36%; }
-.print figcaption { padding: 9px 2px 12px; text-align: center; font: italic clamp(17px, 2vw, 25px)/1.5 var(--serif); }
+.print figcaption { padding: 9px 2px 12px; text-align: center; font: italic clamp(17px, 2vw, 25px)/1.5 var(--invite-font); }
 .print :global(.photo-placeholder) { aspect-ratio: 4/5; }
 .petals { position: absolute; inset: 0; overflow: hidden; pointer-events: none; container-type: size; }
 .petals span {
